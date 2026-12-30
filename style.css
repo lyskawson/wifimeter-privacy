@@ -1,0 +1,113 @@
+:root {
+  --bg: #ffffff;
+  --fg: #1c1b1f;
+  --muted: #5f5c66;
+  --rule: #e3e1e8;
+  --accent: #005fcc;
+  --card: #f7f6f9;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121115;
+    --fg: #e6e1e9;
+    --muted: #a8a3b0;
+    --rule: #2d2b33;
+    --accent: #6db3ff;
+    --card: #1c1b21;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 2.5rem 1.25rem 5rem;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.65;
+  -webkit-text-size-adjust: 100%;
+}
+
+main { max-width: 46rem; margin: 0 auto; }
+
+h1 {
+  font-size: 1.9rem;
+  line-height: 1.25;
+  margin: 0 0 .5rem;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: 1.25rem;
+  margin: 2.75rem 0 .75rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--rule);
+  letter-spacing: -0.01em;
+}
+
+h3 { font-size: 1.02rem; margin: 1.75rem 0 .5rem; }
+
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.35rem; }
+li { margin-bottom: .4rem; }
+
+a { color: var(--accent); text-underline-offset: 2px; }
+
+code {
+  background: var(--card);
+  padding: .12em .38em;
+  border-radius: 4px;
+  font-size: .88em;
+}
+
+.updated { color: var(--muted); margin-bottom: 2rem; }
+
+.langbar {
+  display: flex;
+  gap: .5rem;
+  margin-bottom: 2.25rem;
+  font-size: .9rem;
+}
+
+.langbar a, .langbar span {
+  padding: .3rem .7rem;
+  border-radius: 999px;
+  border: 1px solid var(--rule);
+  text-decoration: none;
+  color: var(--muted);
+}
+
+.langbar span[aria-current] {
+  background: var(--card);
+  color: var(--fg);
+  font-weight: 600;
+}
+
+.tablewrap { overflow-x: auto; margin-bottom: 1rem; }
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 30rem;
+  font-size: .94rem;
+}
+
+th, td {
+  text-align: left;
+  padding: .6rem .7rem;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: top;
+}
+
+th { font-weight: 600; }
+
+footer {
+  margin-top: 3.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: .9rem;
+}
