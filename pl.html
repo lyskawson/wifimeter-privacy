@@ -16,9 +16,9 @@
 </nav>
 
 <h1>Polityka prywatności — WiFi Meter</h1>
-<p class="updated"><strong>Ostatnia aktualizacja:</strong> 30 grudnia 2026</p>
+<p class="updated"><strong>Ostatnia aktualizacja:</strong> 31 grudnia 2026</p>
 
-<p>Ta polityka opisuje, jakie dane przetwarza aplikacja mobilna <strong>WiFi Meter</strong> („Aplikacja”) i w jakim celu. Dotyczy wersji 2.0 i nowszych. Wcześniejsze wersje nie zawierały analityki ani raportów awarii.</p>
+<p>Ta polityka opisuje, jakie dane przetwarza aplikacja mobilna <strong>WiFi Meter</strong> („Aplikacja”) i w jakim celu. Dotyczy wersji 2.0 i nowszych. Wcześniejsze wersje nie wysyłały raportów awarii.</p>
 
 <h2>1. Administrator danych</h2>
 <p>Administratorem danych osobowych jest:</p>
@@ -28,7 +28,7 @@ E-mail: <strong><a href="mailto:lyskawsonstudio@gmail.com">lyskawsonstudio@gmail
 
 <h2>2. Zasada podstawowa: pomiary zostają na urządzeniu</h2>
 <p>Aplikacja nie wymaga konta ani logowania. Nie prowadzimy serwera, na który trafiałyby Twoje pomiary.</p>
-<p>Poniższe dane Aplikacja przetwarza <strong>wyłącznie na Twoim urządzeniu</strong>. Nie wysyła ich do nas ani do dostawców analityki:</p>
+<p>Poniższe dane Aplikacja przetwarza <strong>wyłącznie na Twoim urządzeniu</strong>. Nie wysyła ich do nas ani do Google:</p>
 <ul>
   <li>nazwa sieci Wi-Fi, adres punktu dostępowego (BSSID), kanał, zabezpieczenia i adresy IP,</li>
   <li>siła sygnału, prędkość łącza i ilość przesyłanych danych,</li>
@@ -37,7 +37,7 @@ E-mail: <strong><a href="mailto:lyskawsonstudio@gmail.com">lyskawsonstudio@gmail
   <li>wyniki pingu.</li>
 </ul>
 <p>Pomiary są tylko w pamięci działającej Aplikacji i znikają po jej zamknięciu przez system.</p>
-<p>Trwale na urządzeniu zapisywane są ustawienia: motyw, język, dwa przełączniki prywatności, adresy dodane przez Ciebie do pingu oraz informacja, o które uprawnienia Aplikacja już pytała. Odinstalowanie Aplikacji je usuwa.</p>
+<p>Trwale na urządzeniu zapisywane są ustawienia: motyw, język, przełącznik raportów awarii, adresy dodane przez Ciebie do pingu oraz informacja, o które uprawnienia Aplikacja już pytała. Odinstalowanie Aplikacji je usuwa.</p>
 
 <h2>3. Dostęp do lokalizacji</h2>
 <p>Android udostępnia nazwę sieci Wi-Fi, BSSID i listę sieci w pobliżu tylko aplikacjom z dostępem do dokładnej lokalizacji. Dlatego Aplikacja prosi o ten dostęp, i to dopiero po Twoim dotknięciu.</p>
@@ -51,20 +51,20 @@ E-mail: <strong><a href="mailto:lyskawsonstudio@gmail.com">lyskawsonstudio@gmail
 <h3>4.2 Ping</h3>
 <p>Po naciśnięciu Start Aplikacja wysyła krótkie pytania do Twojego routera, do publicznego serwera DNS firmy Google (8.8.8.8 lub jego adresu IPv6) i do adresów dodanych przez Ciebie. Jak przy każdym połączeniu internetowym, serwer poza Twoją siecią widzi publiczny adres IP. Nazwy wpisane przez Ciebie sprawdza serwer DNS Twojej sieci. Pytania nie zawierają żadnych innych danych.</p>
 
-<h3>4.3 Analityka i raporty awarii: Google Firebase</h3>
-<p>Aplikacja korzysta z usług Google Firebase:</p>
+<h3>4.3 Raporty awarii: Google Firebase</h3>
+<p>Aplikacja korzysta z usługi <strong>Firebase Crashlytics</strong>. Wysyła ona do Google:</p>
 <ul>
-  <li><strong>Firebase Analytics</strong>: pierwsze uruchomienie i sesje, który ekran został otwarty, zmiana motywu, a także wybrany motyw i język. Google zbiera też model urządzenia, wersję systemu, przybliżoną lokalizację (na podstawie adresu IP) i identyfikator instancji aplikacji.</li>
-  <li><strong>Firebase Crashlytics</strong>: raporty awarii i obsłużonych błędów: ślad stosu, stan urządzenia w chwili błędu, identyfikator instalacji.</li>
-  <li><strong>Firebase Performance Monitoring</strong>: dane o wydajności, na przykład czas uruchomienia Aplikacji, oraz kraj ustalony na podstawie adresu IP.</li>
+  <li><strong>raporty awarii i obsłużonych błędów</strong>: opis błędu i ślad stosu, stan Aplikacji i urządzenia w tej chwili, wersje Aplikacji i Androida oraz identyfikatory instalacji i sesji,</li>
+  <li><strong>podstawowe dane o sesji</strong>, także bez awarii: model urządzenia, rodzaj połączenia, wersje Aplikacji i Androida oraz czas otwarcia Aplikacji. Pokazują, jaka część uruchomień kończy się bez awarii.</li>
 </ul>
-<p>Do tych danych <strong>nie dołączamy</strong> nazw i adresów sieci, nazw urządzeń, wyników pomiarów ani wpisanych przez Ciebie adresów. Aplikacja nie używa identyfikatora reklamowego.</p>
-<p>Oba rodzaje zbierania są domyślnie włączone. Wyłączysz je osobno w Aplikacji: <strong>Ustawienia → Prywatność i dane</strong>. Wyłączenie danych o użyciu działa od razu. Po wyłączeniu raportów awarii od razu ustają raporty o obsłużonych błędach, a automatyczne raporty awarii od następnego uruchomienia Aplikacji. Awarie zapisane przy wyłączonych raportach są usuwane z urządzenia i nie są wysyłane.</p>
+<p>Do tych danych <strong>nie dołączamy</strong> nazw i adresów sieci, nazw urządzeń, wyników pomiarów ani wpisanych przez Ciebie adresów. Aplikacja nie zawiera analityki użycia i nie używa identyfikatora reklamowego.</p>
+<p>Raporty awarii są domyślnie włączone. Wyłączysz je w Aplikacji: <strong>Ustawienia → Prywatność i dane</strong>. Raporty o obsłużonych błędach ustają wtedy od razu, a automatyczne zbieranie od następnego uruchomienia Aplikacji. Awarie zapisane przy wyłączonych raportach są usuwane z urządzenia i nie są wysyłane.</p>
 <ul>
-  <li>Cel: diagnozowanie błędów, stabilność i rozwój Aplikacji.</li>
-  <li>Podstawa prawna: art. 6 ust. 1 lit. f RODO, czyli prawnie uzasadniony interes polegający na utrzymaniu i ulepszaniu Aplikacji. Przełączniki w Aplikacji służą do wniesienia sprzeciwu.</li>
+  <li>Cel: diagnozowanie błędów i stabilność Aplikacji.</li>
+  <li>Podstawa prawna: art. 6 ust. 1 lit. f RODO, czyli prawnie uzasadniony interes polegający na utrzymaniu i ulepszaniu Aplikacji. Przełącznik w Aplikacji służy do wniesienia sprzeciwu.</li>
   <li>Dostawca: Google Ireland Limited. Polityka prywatności: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
 </ul>
+<p><strong>Wersja 2.0.0</strong>, dostępna przez krótki czas 30 grudnia 2026, korzystała też z Firebase Analytics (otwierane ekrany, wybrany motyw i język, model urządzenia, przybliżona lokalizacja z adresu IP) i Firebase Performance Monitoring (czas uruchomienia Aplikacji, kraj z adresu IP). Późniejsze wersje nie zawierają żadnej z tych usług. Aktualizacja Aplikacji kończy to zbieranie.</p>
 
 <h2>5. Czego Aplikacja nie robi</h2>
 <ul>
@@ -89,8 +89,8 @@ E-mail: <strong><a href="mailto:lyskawsonstudio@gmail.com">lyskawsonstudio@gmail
 <h2>7. Okres przechowywania i usuwanie</h2>
 <ul>
   <li>Pomiary: do zamknięcia Aplikacji. Ustawienia: do odinstalowania Aplikacji.</li>
-  <li>Dane analityczne przypisane do instancji aplikacji: do 2 miesięcy, potem Google usuwa je automatycznie.</li>
-  <li>Raporty awarii: 90 dni. Dane o wydajności: do 60 dni.</li>
+  <li>Raporty awarii i ich identyfikatory: 90 dni.</li>
+  <li>Dane z wersji 2.0.0: analityczne do 2 miesięcy, o wydajności do 60 dni.</li>
   <li>Korespondencja e-mail: przez czas potrzebny do obsługi sprawy.</li>
 </ul>
 
@@ -99,7 +99,7 @@ E-mail: <strong><a href="mailto:lyskawsonstudio@gmail.com">lyskawsonstudio@gmail
 
 <h2>9. Twoje prawa (RODO)</h2>
 <p>Masz prawo do dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia oraz do sprzeciwu wobec przetwarzania opartego na prawnie uzasadnionym interesie.</p>
-<p>Ponieważ Aplikacja nie prowadzi kont, na podstawie danych analitycznych nie możemy ustalić, kim jesteś. Dalsze zbieranie zatrzymasz przełącznikami w <strong>Ustawieniach → Prywatność i dane</strong>, a dane z urządzenia usuniesz, odinstalowując Aplikację.</p>
+<p>Ponieważ Aplikacja nie prowadzi kont, na podstawie raportów awarii nie możemy ustalić, kim jesteś. Dalsze zbieranie zatrzymasz przełącznikiem w <strong>Ustawieniach → Prywatność i dane</strong>, a dane z urządzenia usuniesz, odinstalowując Aplikację.</p>
 <p>Możesz też wnieść skargę do organu nadzorczego. W Polsce jest nim Prezes Urzędu Ochrony Danych Osobowych (<a href="https://uodo.gov.pl">uodo.gov.pl</a>).</p>
 
 <h2>10. Przekazywanie danych poza EOG</h2>
@@ -111,7 +111,7 @@ E-mail: <strong><a href="mailto:lyskawsonstudio@gmail.com">lyskawsonstudio@gmail
 <h2>12. Zmiany polityki</h2>
 <p>O istotnych zmianach poinformujemy, aktualizując datę na początku tej strony, a w razie potrzeby także w Aplikacji.</p>
 
-<footer>WiFi Meter — polityka prywatności. Ostatnia aktualizacja: 30 grudnia 2026.</footer>
+<footer>WiFi Meter — polityka prywatności. Ostatnia aktualizacja: 31 grudnia 2026.</footer>
 
 </main>
 </body>

@@ -16,9 +16,9 @@
 </nav>
 
 <h1>Privacy Policy — WiFi Meter</h1>
-<p class="updated"><strong>Last updated:</strong> 30 December 2026</p>
+<p class="updated"><strong>Last updated:</strong> 31 December 2026</p>
 
-<p>This policy describes what data the <strong>WiFi Meter</strong> mobile application ("the App") processes, and why. It covers version 2.0 and later. Earlier versions had no analytics and no crash reports.</p>
+<p>This policy describes what data the <strong>WiFi Meter</strong> mobile application ("the App") processes, and why. It covers version 2.0 and later. Earlier versions had no crash reports.</p>
 
 <h2>1. Data controller</h2>
 <p>The controller of personal data is:</p>
@@ -28,7 +28,7 @@ Email: <strong><a href="mailto:lyskawsonstudio@gmail.com">lyskawsonstudio@gmail.
 
 <h2>2. Core principle: measurements stay on your device</h2>
 <p>The App requires no account and no sign-in. We do not operate a server that receives your measurements.</p>
-<p>The App processes the following <strong>only on your device</strong>. It does not send it to us or to the analytics provider:</p>
+<p>The App processes the following <strong>only on your device</strong>. It does not send it to us or to Google:</p>
 <ul>
   <li>the name of the Wi-Fi network, the address of the access point (BSSID), the channel, security and IP addresses,</li>
   <li>signal strength, link speed and the amount of traffic,</li>
@@ -37,7 +37,7 @@ Email: <strong><a href="mailto:lyskawsonstudio@gmail.com">lyskawsonstudio@gmail.
   <li>ping results.</li>
 </ul>
 <p>Measurements are held only in the memory of the running App and are gone when the system closes it.</p>
-<p>Your settings are stored on the device: theme, language, the two privacy switches, the addresses you add for ping, and which permissions the App has already asked for. Uninstalling the App removes them.</p>
+<p>Your settings are stored on the device: theme, language, the crash report switch, the addresses you add for ping, and which permissions the App has already asked for. Uninstalling the App removes them.</p>
 
 <h2>3. Access to location</h2>
 <p>Android gives the name of the Wi-Fi network, the BSSID and the list of nearby networks only to apps with access to precise location. That is why the App asks for it, and only after you tap.</p>
@@ -51,20 +51,20 @@ Email: <strong><a href="mailto:lyskawsonstudio@gmail.com">lyskawsonstudio@gmail.
 <h3>4.2 Ping</h3>
 <p>When you tap Start, the App sends short questions to your router, to Google's public DNS server (8.8.8.8 or its IPv6 address) and to the addresses you have added. As with any internet connection, a server outside your network sees the public IP address. Names that you type are looked up by the DNS server of your network. The questions contain no other data.</p>
 
-<h3>4.3 Analytics and crash reporting: Google Firebase</h3>
-<p>The App uses Google Firebase:</p>
+<h3>4.3 Crash reports: Google Firebase</h3>
+<p>The App uses <strong>Firebase Crashlytics</strong>. It sends to Google:</p>
 <ul>
-  <li><strong>Firebase Analytics</strong>: the first start and sessions, which screen was opened, a change of the theme, together with the chosen theme and language. Google also collects the device model, OS version, approximate location (from the IP address) and an app instance identifier.</li>
-  <li><strong>Firebase Crashlytics</strong>: reports of crashes and handled errors: stack trace, state of the device at the time of the error, installation identifier.</li>
-  <li><strong>Firebase Performance Monitoring</strong>: performance data, such as the start time of the App, and the country derived from the IP address.</li>
+  <li><strong>reports of crashes and handled errors</strong>: the error and its stack trace, the state of the App and the device at that moment, the versions of the App and Android, and the identifiers of the installation and the session,</li>
+  <li><strong>basic session data</strong>, also without a crash: the device model, the type of connection, the versions of the App and Android, and when the App was opened. They show what share of launches ends without a crash.</li>
 </ul>
-<p>We <strong>do not attach</strong> network names or addresses, device names, measurements or addresses you type to this data. The App does not use the advertising ID.</p>
-<p>Both kinds of collection are on by default. You can turn each off in the App: <strong>Settings → Privacy and data</strong>. Turning off usage data takes effect immediately. Turning off crash reports stops reports of handled errors immediately, and automatic crash reports from the next start of the App. Crashes recorded while reports are off are deleted from the device and never sent.</p>
+<p>We <strong>do not attach</strong> network names or addresses, device names, measurements or addresses you type to this data. The App has no usage analytics and does not use the advertising ID.</p>
+<p>Crash reports are on by default. You can turn them off in the App: <strong>Settings → Privacy and data</strong>. Reports of handled errors then stop immediately, and automatic collection stops from the next start of the App. Crashes recorded while reports are off are deleted from the device and never sent.</p>
 <ul>
-  <li>Purpose: diagnosing errors, stability and improvement of the App.</li>
-  <li>Legal basis: Art. 6(1)(f) GDPR, our legitimate interest in maintaining and improving the App. The switches in the App are how you exercise your right to object.</li>
+  <li>Purpose: diagnosing errors and keeping the App stable.</li>
+  <li>Legal basis: Art. 6(1)(f) GDPR, our legitimate interest in maintaining and improving the App. The switch in the App is how you exercise your right to object.</li>
   <li>Provider: Google Ireland Limited. Privacy policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
 </ul>
+<p><strong>Version 2.0.0</strong>, available for a short time on 30 December 2026, also used Firebase Analytics (opened screens, the chosen theme and language, the device model, approximate location from the IP address) and Firebase Performance Monitoring (start time of the App, the country from the IP address). Later versions have neither. Updating the App ends that collection.</p>
 
 <h2>5. What the App does not do</h2>
 <ul>
@@ -89,8 +89,8 @@ Email: <strong><a href="mailto:lyskawsonstudio@gmail.com">lyskawsonstudio@gmail.
 <h2>7. Retention and deletion</h2>
 <ul>
   <li>Measurements: until the App closes. Settings: until you uninstall the App.</li>
-  <li>Analytics data tied to an app instance: up to 2 months, after which Google deletes it automatically.</li>
-  <li>Crash reports: 90 days. Performance data: up to 60 days.</li>
+  <li>Crash reports and their identifiers: 90 days.</li>
+  <li>Data from version 2.0.0: analytics up to 2 months, performance up to 60 days.</li>
   <li>Email correspondence: as long as needed to handle your enquiry.</li>
 </ul>
 
@@ -99,7 +99,7 @@ Email: <strong><a href="mailto:lyskawsonstudio@gmail.com">lyskawsonstudio@gmail.
 
 <h2>9. Your rights (GDPR)</h2>
 <p>You have the right to access your data, rectify it, erase it, restrict its processing, port it, and object to processing based on legitimate interest.</p>
-<p>Because the App has no accounts, we cannot tell who you are from analytics data. You can stop further collection with the switches in <strong>Settings → Privacy and data</strong>, and remove the data on your device by uninstalling the App.</p>
+<p>Because the App has no accounts, we cannot tell who you are from crash reports. You can stop further collection with the switch in <strong>Settings → Privacy and data</strong>, and remove the data on your device by uninstalling the App.</p>
 <p>You can also lodge a complaint with a supervisory authority. In Poland this is the President of the Personal Data Protection Office (<a href="https://uodo.gov.pl">uodo.gov.pl</a>).</p>
 
 <h2>10. Transfers outside the EEA</h2>
@@ -111,7 +111,7 @@ Email: <strong><a href="mailto:lyskawsonstudio@gmail.com">lyskawsonstudio@gmail.
 <h2>12. Changes to this policy</h2>
 <p>We will announce material changes by updating the date at the top of this page and, where appropriate, in the App.</p>
 
-<footer>WiFi Meter — privacy policy. Last updated: 30 December 2026.</footer>
+<footer>WiFi Meter — privacy policy. Last updated: 31 December 2026.</footer>
 
 </main>
 </body>
